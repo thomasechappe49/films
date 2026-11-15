@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" style="--bg: #142442;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<html lang="fr" style=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ma bibliothèque de films</title>
@@ -628,12 +628,12 @@
     margin-bottom:14px;
   }
 </style>
-<link type="text/css" rel="stylesheet" id="dark-mode-custom-link"><link type="text/css" rel="stylesheet" id="dark-mode-general-link"><style lang="en" type="text/css" id="dark-mode-custom-style"></style><style lang="en" type="text/css" id="dark-mode-native-style"></style><style lang="en" type="text/css" id="dark-mode-native-sheet"></style><link type="text/css" rel="stylesheet" id="dark-mode-custom-link"><link type="text/css" rel="stylesheet" id="dark-mode-general-link"><style lang="en" type="text/css" id="dark-mode-custom-style"></style><style lang="en" type="text/css" id="dark-mode-native-style"></style><style lang="en" type="text/css" id="dark-mode-native-sheet"></style></head>
+<link type="text/css" rel="stylesheet" id="dark-mode-custom-link"><link type="text/css" rel="stylesheet" id="dark-mode-general-link"><style lang="en" type="text/css" id="dark-mode-custom-style"></style><style lang="en" type="text/css" id="dark-mode-native-style"></style><style lang="en" type="text/css" id="dark-mode-native-sheet"></style><link type="text/css" rel="stylesheet" id="dark-mode-custom-link"><link type="text/css" rel="stylesheet" id="dark-mode-general-link"><style lang="en" type="text/css" id="dark-mode-custom-style"></style><style lang="en" type="text/css" id="dark-mode-native-style"></style><style lang="en" type="text/css" id="dark-mode-native-sheet"></style><link type="text/css" rel="stylesheet" id="dark-mode-custom-link"><link type="text/css" rel="stylesheet" id="dark-mode-general-link"><style lang="en" type="text/css" id="dark-mode-custom-style"></style><style lang="en" type="text/css" id="dark-mode-native-style"></style><style lang="en" type="text/css" id="dark-mode-native-sheet"></style></head>
 <body style="background-image: url(&quot;https://images.pexels.com/photos/4608979/pexels-photo-4608979.jpeg&quot;); background-size: cover; background-position: center center; background-repeat: no-repeat; background-attachment: fixed;" class="has-bg-image">
 
 <header data-dashlane-rid="c9cde8c3f2fcd608" data-dashlane-classification="account">
   <h1>🎬 Ma bibliothèque de films</h1>
-  <div class="stats" id="stats">1263 films au total · 1 vu · 20 non identifiés</div>
+  <div class="stats" id="stats">1263 films au total · 2 vus · 20 non identifiés</div>
   <div class="search-wrap">
     <input id="search" type="search" placeholder="Rechercher un titre..." autocomplete="off" data-dashlane-rid="5e705d0ab2df0ac8" data-dashlane-classification="query">
     <button class="clear-btn" id="clearBtn" aria-label="Effacer" style="display: none;">✕</button>
@@ -683,7 +683,7 @@
   <div class="toolbar">
     <button class="tool-btn" id="updateBtn" type="button" title="Demander à Claude de mettre à jour la bibliothèque" data-dashlane-label="true" data-dashlane-rid="b556607c9e69a6e5" data-dashlane-classification="action">🔄 Mise à jour</button>
     <button class="tool-btn" id="updateUnknownBtn" type="button" title="Demander à Claude d'identifier uniquement les films marqués « non identifié »" data-dashlane-label="true" data-dashlane-rid="5182afefe126fa60" data-dashlane-classification="action">🔎 Films inconnus</button>
-    <button class="tool-btn" id="saveBtn" type="button" title="Tout est publié sur GitHub (Alt+clic : reconfigurer)" data-dashlane-label="true" data-dashlane-rid="5e17c8e2dafbef8c" data-dashlane-classification="action">💾 Enregistrer</button>
+    <button class="tool-btn has-changes" id="saveBtn" type="button" title="1 changement « vu / pas vu » pas encore publié sur GitHub (Alt+clic : reconfigurer)" data-dashlane-label="true" data-dashlane-rid="5e17c8e2dafbef8c" data-dashlane-classification="action">💾 Enregistrer (1)</button>
     <button class="tool-btn" id="folderBtn" type="button" title="Changer le dossier des films" data-dashlane-label="true" data-dashlane-rid="c429f72aa3997d22" data-dashlane-classification="action">📁 Dossier</button>
     <button class="tool-btn" id="bgSettingsBtn" type="button" title="Personnaliser le fond" data-dashlane-label="true" data-dashlane-rid="bd3bdf619ca28272" data-dashlane-classification="action">🎨 Fond</button>
   </div>
@@ -4120,7 +4120,7 @@ const MOVIES = [
     "resume": "Ce documentaire diffusé sur Arte retrace le parcours du groupe de hard rock australien AC/DC, de ses débuts jusqu'à son statut de légende toujours en activité. À travers images d'archives et témoignages, il revient sur les moments clés d'une carrière marquée par la persévérance et la fidélité à un son inchangé depuis cinquante ans.",
     "fichier_original": "AC-DC - Forever Young_Arte_2023_07_07_22_39.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -19913,7 +19913,7 @@ function handleFolderClick(){
 // Apparence inscrite EN DUR dans ce fichier, réécrite par « 💾 Enregistrer » : elle suit donc
 // le fichier quand il est publié ou copié. Sans cela, le fond n'existait que dans le
 // navigateur où il avait été choisi et disparaissait à la réouverture ailleurs.
-const APPEARANCE = {"bg":"#142442","bgImage":"https://images.pexels.com/photos/4608979/pexels-photo-4608979.jpeg","transparentCards":false};
+const APPEARANCE = {"bg":null,"bgImage":"https://images.pexels.com/photos/4608979/pexels-photo-4608979.jpeg","transparentCards":false};
 let COLORS = { bg: null, bgImage: null, transparentCards: false };
 const COLORS_KEY = K('colors');
 function persistColors(){ try{ localStorage.setItem(COLORS_KEY, JSON.stringify(COLORS)); return true; }catch(e){ return false; } }
