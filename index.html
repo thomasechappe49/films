@@ -633,7 +633,7 @@
 
 <header data-dashlane-rid="c9cde8c3f2fcd608" data-dashlane-classification="account">
   <h1>🎬 Ma bibliothèque de films</h1>
-  <div class="stats" id="stats">1253 films au total · 2 vus · 14 non identifiés</div>
+  <div class="stats" id="stats">1148 résultats sur 1253 · 105 vus · 14 non identifiés</div>
   <div class="search-wrap">
     <input id="search" type="search" placeholder="Rechercher un titre..." autocomplete="off" data-dashlane-rid="5e705d0ab2df0ac8" data-dashlane-classification="query">
     <button class="clear-btn" id="clearBtn" aria-label="Effacer" style="display: none;">✕</button>
@@ -683,7 +683,7 @@
   <div class="toolbar">
     <button class="tool-btn" id="updateBtn" type="button" title="Demander à Claude de mettre à jour la bibliothèque" data-dashlane-label="true" data-dashlane-rid="b556607c9e69a6e5" data-dashlane-classification="action">🔄 Mise à jour</button>
     <button class="tool-btn" id="updateUnknownBtn" type="button" title="Demander à Claude d'identifier uniquement les films marqués « non identifié »" data-dashlane-label="true" data-dashlane-rid="5182afefe126fa60" data-dashlane-classification="action">🔎 Films inconnus</button>
-    <button class="tool-btn" id="saveBtn" type="button" title="Tout est publié sur GitHub (Alt+clic : reconfigurer)" data-dashlane-label="true" data-dashlane-rid="5e17c8e2dafbef8c" data-dashlane-classification="action">💾 Enregistrer</button>
+    <button class="tool-btn has-changes" id="saveBtn" type="button" title="103 changements « vu / pas vu » pas encore publiés sur GitHub (Alt+clic : reconfigurer)" data-dashlane-label="true" data-dashlane-rid="5e17c8e2dafbef8c" data-dashlane-classification="action">💾 Enregistrer (103)</button>
     <button class="tool-btn" id="folderBtn" type="button" title="Changer le dossier des films" data-dashlane-label="true" data-dashlane-rid="c429f72aa3997d22" data-dashlane-classification="action">📁 Dossier</button>
     <button class="tool-btn" id="bgSettingsBtn" type="button" title="Personnaliser le fond" data-dashlane-label="true" data-dashlane-rid="bd3bdf619ca28272" data-dashlane-classification="action">🎨 Fond</button>
   </div>
@@ -4061,7 +4061,7 @@ const MOVIES = [
     "resume": "Dans l'État totalitaire d'Océania, le tout-puissant Big Brother contrôle chaque aspect de la vie des citoyens. Winston Smith, fonctionnaire du gouvernement, tombe amoureux de Julia, un acte considéré comme criminel. Ensemble, ils tentent d'échapper à la surveillance permanente du régime, dans un monde divisé et en guerre où toute rébellion est brisée.",
     "fichier_original": "1984.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -8429,7 +8429,7 @@ const MOVIES = [
     "resume": "En 2019, à Neo-Tokyo reconstruite après une explosion ayant déclenché la Troisième Guerre mondiale, le chef de gang Kaneda découvre que son ami Tetsuo a développé des pouvoirs surnaturels après une rencontre avec un enfant issu d'un programme militaire secret. En enquêtant, Kaneda découvre l'existence d'AKIRA, le secret gouvernemental le mieux gardé, endormi dans les profondeurs de la ville.",
     "fichier_original": "Akira.1080p.Multi.x264.AC3-Kayneth.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img2.acsta.net/c_310_420/img/15/bf/15bf220d29691722e98298080cccdfb7.jpg"
   },
   {
@@ -8445,7 +8445,7 @@ const MOVIES = [
     "resume": "En l'an 2977, Albator commande le vaisseau Arcadia en tant que corsaire spatial, condamné à mort mais insaisissable. Un jeune assassin nommé Yama s'infiltre à bord du navire alors qu'Albator lance une guerre contre la Coalition Gaia pour défendre la Terre, sa planète d'origine.",
     "fichier_original": "Albator 2013.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img6.acsta.net/c_310_420/pictures/210/459/21045968_20131002122115037.jpg"
   },
   {
@@ -8477,7 +8477,7 @@ const MOVIES = [
     "resume": "Adaptation animée en images de synthèse du manga Gantz, ce film de science-fiction suit un groupe de morts ramenés à la vie et forcés d'affronter des créatures extraterrestres dans un jeu mortel. L'animation en 3D offre un rendu visuel spectaculaire fidèle au matériau d'origine.",
     "fichier_original": "Gantz O.2016 VOSTFR.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img3.acsta.net/c_310_420/pictures/16/05/03/12/27/522454.jpg"
   },
   {
@@ -8492,7 +8492,7 @@ const MOVIES = [
     "resume": "En 2029 à Newport City, le Major Motoko Kusanagi, cyborg ultra-perfectionnée, dirige la Section 9, une unité anti-terroriste d'élite. Elle enquête sur un mystérieux cyber-virus appelé le \"Marionnettiste\" qui peut contrôler les esprits et modifier les souvenirs, une quête qui la pousse à questionner sa propre humanité.",
     "fichier_original": "Ghost in the Shell vostfr.mkv / Ghost.in.the.Shell.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img5.acsta.net/c_310_420/img/c4/54/c45409cfc5212060d0fbbf5524af3906.jpg"
   },
   {
@@ -8615,7 +8615,7 @@ const MOVIES = [
     "resume": "À Détroit en 1995, Jimmy Smith Jr. aspire à devenir rappeur mais manque de confiance. Vivant entre quartiers blancs et noirs le long de la ligne 8 Mile Road, il accumule les déboires familiaux et sentimentaux, avant de devoir se surpasser lors d'une battle de rap décisive.",
     "fichier_original": "8 Mile.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img4.acsta.net/medias/nmedia/00/02/46/93/affiche.jpg"
   },
   {
@@ -8630,7 +8630,7 @@ const MOVIES = [
     "resume": "Un tireur d'élite des Navy SEAL, Chris Kyle, est envoyé en Irak pour protéger ses compagnons d'armes. Sa précision remarquable sauve de nombreuses vies au combat, lui valant le surnom de \"La Légende\", mais sa réputation le rend vulnérable et, à son retour, il lutte pour réintégrer la vie civile.",
     "fichier_original": "American.Sniper.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img2.acsta.net/c_310_420/pictures/14/10/14/09/50/570218.jpg"
   },
   {
@@ -8660,7 +8660,7 @@ const MOVIES = [
     "resume": "Le film retrace l'histoire du groupe Queen et de son chanteur emblématique Freddie Mercury. Il suit son ascension fulgurante, les excès qui menacent le groupe, et son retour triomphal lors du concert Live Aid malgré la maladie.",
     "fichier_original": "Bohemian Rhapsody (2018) VO.mp4 / Bohemian.Rhapsody (2018) VF.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img5.acsta.net/c_310_420/pictures/18/05/15/16/26/2028013.jpg"
   },
   {
@@ -8926,7 +8926,7 @@ const MOVIES = [
     "resume": "Philippe Abrams, directeur d'une agence postale en Provence, est muté par mesure disciplinaire pour deux ans à Bergues, dans le Nord-Pas-de-Calais. Arrivé avec de nombreux préjugés sur la région, il découvre progressivement la chaleur et l'hospitalité des habitants du Nord. Le mensonge qu'il raconte ensuite à sa femme sur sa vie là-bas donne lieu à une comédie de malentendus qui s'achève sur une réconciliation familiale et une nouvelle affection pour sa région d'adoption.",
     "fichier_original": "Bienvenu chez les chtis.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11262,7 +11262,7 @@ const MOVIES = [
     "resume": "Ce film de science-fiction suit l'évolution de l'humanité à travers différentes périodes historiques, marquées par des rencontres avec des monolithes noirs énigmatiques censés guider notre développement. Le récit se poursuit avec une mission spatiale sur la Lune puis une expédition vers Jupiter, où l'astronaute David Bowman entreprend un voyage transcendantal au-delà de l'infini.",
     "fichier_original": "2001 A Space Odyssey.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11278,7 +11278,7 @@ const MOVIES = [
     "resume": "En 1955 à New York, un enquêteur privé nommé Harold Angel est engagé pour retrouver un chanteur disparu. Son enquête le mène à La Nouvelle-Orléans où il découvre que celui-ci a vendu son âme au diable en échange de la célébrité, avant de réaliser qu'il est lui-même Johnny, vivant sous une fausse identité, alors que le diable vient réclamer l'âme qui lui appartient.",
     "fichier_original": "Angel Heart - HD.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11308,7 +11308,7 @@ const MOVIES = [
     "resume": "La reine d'Égypte Cléopâtre décide de construire un magnifique palais en trois mois pour prouver la supériorité de sa civilisation à Jules César. L'architecte Numérobis demande l'aide des Gaulois Astérix et Obélix ainsi que du druide Panoramix pour affronter les sabotages de l'architecte rival Amonbofis et des Romains avant l'expiration du délai.",
     "fichier_original": "Astérix et Obélix Mission Cléopâtre.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11323,7 +11323,7 @@ const MOVIES = [
     "resume": "En 2154, Jake Sully, un marine paralysé, se voit confier une mission sur Pandora : contrôler un corps Na'vi cloné pour négocier avec les autochtones. Au fil de son intégration dans la tribu, il tombe amoureux de Neytiri et se range du côté des Na'vis contre l'exploitation militaire de leur planète.",
     "fichier_original": "Avatar.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11338,7 +11338,7 @@ const MOVIES = [
     "resume": "Plus d'une décennie après la première guerre entre les Na'vi et les humains, Jake Sully et sa famille sont contraints de quitter leur territoire forestier pour chercher refuge auprès du clan Metkayina, une communauté Na'vi côtière. Ils doivent s'adapter à cette culture océanique tout en affrontant le retour des forces humaines dirigées par le Colonel Quaritch, revenu sous forme de clone Na'vi.",
     "fichier_original": "Avatar.The.Way.Of.Water.2022.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11352,7 +11352,7 @@ const MOVIES = [
     "resume": "Bernie, un orphelin découvert dans une poubelle à sa naissance, entreprend une quête pour retrouver ses parents biologiques. Il localise son père sans-abri, rencontre Marion dont il tombe amoureux, et convainc son père d'enlever sa mère qu'il croit victime d'un complot mafieux, aboutissant à une série d'événements absurdes et violents.",
     "fichier_original": "Bernie (1996).avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11367,7 +11367,7 @@ const MOVIES = [
     "resume": "Un étudiant qui rentre chez lui découvre une oreille humaine coupée dans un champ, ce qui le plonge dans une enquête sur une vaste conspiration criminelle. Il se lie d'amitié avec la fille d'un inspecteur de police et noue une relation troublante avec une chanteuse de bar aux prises avec un gangster psychopathe.",
     "fichier_original": "Blue Velvet.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11397,7 +11397,7 @@ const MOVIES = [
     "resume": "Cette comédie noire raconte l'histoire de trois hommes — un chômeur, un inspecteur de police et un assassin — entraînés dans une série d'événements surréalistes et de meurtres absurdes. Leurs rencontres improbables à Paris engendrent une cascade de situations rocambolesques où règnent la solitude et l'absurde.",
     "fichier_original": "Buffet Froid - Dvdrip Xvid.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11412,7 +11412,7 @@ const MOVIES = [
     "resume": "Un analyste de la CIA alcoolique poussé à la démission se voit voler des documents confidentiels par deux employés d'une salle de sport qui tentent de les monnayer. Cette quête maladroite provoque une série de malentendus et de tragédies impliquant un marshal fédéral coureur de jupons et d'autres personnages excentriques.",
     "fichier_original": "Burn After Reading (2008).avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11427,7 +11427,7 @@ const MOVIES = [
     "resume": "Cette comédie noire belge suit une équipe de jeunes cinéastes documentant les activités d'un tueur en série charismatique nommé Ben, qui cible notamment les personnes âgées. Au fur et à mesure du tournage, l'équipe devient progressivement complice des meurtres, aidant activement Ben dans ses crimes.",
     "fichier_original": "C'est arrivé près de chez vous.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11441,7 +11441,7 @@ const MOVIES = [
     "resume": "Après un grave accident automobile, James Ballard développe une fascination morbide pour les blessures et noue une relation avec la passagère du véhicule adverse. Les deux protagonistes découvrent ensemble une forme d'excitation sexuelle singulière, qu'ils ne trouvent qu'à travers des scènes de collisions automobiles.",
     "fichier_original": "Crash - 1996.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11456,7 +11456,7 @@ const MOVIES = [
     "resume": "Un jeune garçon nommé Daryl est découvert dans les bois sans aucun souvenir de son identité. Placé chez des parents adoptifs, il manifeste des capacités surhumaines et développe de véritables émotions avec sa nouvelle famille, avant que des agents du gouvernement ne révèlent qu'il s'agit en réalité d'un androïde militaire qu'il doit fuir pour retrouver ceux qui l'aiment vraiment.",
     "fichier_original": "DARYL - De Simon Wincer, 1986.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11472,7 +11472,7 @@ const MOVIES = [
     "resume": "Un officier de l'armée nordiste, John Dunbar, se rend volontairement à un fort isolé après la Guerre de Sécession. Il établit progressivement des liens fraternels avec une tribu sioux et devient « Danse avec les Loups », épousant une femme adoptée par la tribu et abandonnant son identité militaire pour vivre intégré à leur communauté.",
     "fichier_original": "Danse avec les Loups.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11487,7 +11487,7 @@ const MOVIES = [
     "resume": "Un mécanicien taciturne à Los Angeles mène une double vie : cascadeur le jour et chauffeur pour des criminels la nuit. Lorsqu'il se lie d'amitié avec sa voisine Irene et son fils, un braquage qui tourne mal l'entraîne dans une spirale de violence où il doit protéger ceux qu'il aime contre des mafieux impitoyables.",
     "fichier_original": "Drive 2011.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11501,7 +11501,7 @@ const MOVIES = [
     "resume": "Dans un futur lointain, l'épice, substance précieuse permettant les voyages spatiaux, ne se trouve que sur la planète désertique Arrakis. Le duc Leto Atréides et sa famille tombent dans un piège tendu par les Harkonnens ; son fils Paul et sa mère Jessica s'échappent et trouvent refuge parmi les Fremen, qui le reconnaissent comme le messie annoncé.",
     "fichier_original": "Dune 1984 (VFF-VO).mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11516,7 +11516,7 @@ const MOVIES = [
     "resume": "Le duc Leto Atréides reçoit le gouvernement de la planète désertique Arrakis, unique source de l'Épice, une substance essentielle à l'économie impériale. Après une trahison amère, son fils Paul et sa mère Jessica trouvent refuge auprès des Fremen, le peuple indigène du désert, qui les perçoivent comme le messie annoncé destiné à les libérer de l'oppression de l'Imperium.",
     "fichier_original": "Dune.2021.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11589,7 +11589,7 @@ const MOVIES = [
     "resume": "En 1922 à New York, Nick Carraway emménage près du mystérieux magnat Jay Gatsby, qui organise des fêtes somptueuses dans l'espoir de reconquérir son amour perdu, Daisy Buchanan, une femme mariée. Gatsby et Daisy commencent une liaison, mais leurs plans s'effondrent tragiquement, menant à la chute d'un homme rongé par l'illusion du rêve américain.",
     "fichier_original": "Gatsby le Magnifique.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11605,7 +11605,7 @@ const MOVIES = [
     "resume": "Ce film épique raconte la chute du général romain Maximus, destiné à succéder à l'empereur Marc Aurèle. Trahi et laissé pour mort par le fils ambitieux de l'empereur, Commode, Maximus devient esclave gladiateur et conquiert le cœur du peuple romain dans l'arène du Colisée avant d'affronter son ennemi dans un duel décisif pour venger sa famille assassinée.",
     "fichier_original": "Gladiator.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11620,7 +11620,7 @@ const MOVIES = [
     "resume": "Connor MacLeod, un guerrier écossais du XVIe siècle devenu immortel après sa première mort, vit à New York sous une fausse identité. Il découvre qu'il doit affronter le Kurgan, son ennemi juré, pour remporter le « Prix » — une capacité spéciale accordée au dernier immortel survivant.",
     "fichier_original": "Highlander.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11636,7 +11636,7 @@ const MOVIES = [
     "resume": "Le film raconte l'histoire vraie de Paul Rusesabagina, gérant de l'Hôtel des Mille Collines à Kigali, qui a protégé plus de 1 200 personnes pendant le génocide rwandais de 1994. Cet homme d'origine hutu utilise son courage et son influence pour sauver des Tutsis et des Hutus modérés face aux massacres systématiques.",
     "fichier_original": "Hotel Rwanda.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11651,7 +11651,7 @@ const MOVIES = [
     "resume": "Ce western spaghetti se déroule lors de la conquête de l'Ouest, focalisé sur la rivalité pour l'appropriation de terres durant la construction d'une ligne de chemin de fer. Un mystérieux joueur d'harmonica, un aventurier en quête de rédemption et une jeune veuve héritière s'opposent à un tueur sans scrupules embauché par le magnat du rail, jusqu'à un duel final chargé de sens symbolique.",
     "fichier_original": "Il etait une fois dans l'Ouest - HD.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11666,7 +11666,7 @@ const MOVIES = [
     "resume": "John Wick, un ancien tueur à gages en retraite, voit sa vie basculer après le décès de son épouse. Recevant un chiot en cadeau posthume, il s'y attache profondément, mais des mafiosi russes le volent et tuent l'animal. Découvrant que le chef des assaillants est le fils de son ancien employeur, Wick sort de sa retraite pour une vengeance implacable.",
     "fichier_original": "John Wick 1.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11681,7 +11681,7 @@ const MOVIES = [
     "resume": "John Wick doit honorer une ancienne dette envers un parrain de la mafia italienne en éliminant la sœur de ce dernier. Après avoir accompli cette mission, il est trahi et devient la cible d'un contrat de sept millions de dollars, poursuivi par les plus dangereux assassins du monde avant d'être excommunié par l'organisation souterraine des criminels.",
     "fichier_original": "John Wick 2.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11696,7 +11696,7 @@ const MOVIES = [
     "resume": "Après avoir tué au sein du Continental Hotel, John Wick est excommunié et devient une cible pour tous les tueurs du monde, sa tête mise à prix pour 14 millions de dollars. Sa quête pour lever son excommunication auprès de la Grande Table le mène de Casablanca jusqu'à un affrontement final au Continental.",
     "fichier_original": "John Wick 3 Parabellum.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11711,7 +11711,7 @@ const MOVIES = [
     "resume": "Après avoir survécu à la trahison de Winston, John Wick s'engage dans une insurrection contre la Grande Table avec l'aide du Bowery King. Le Marquis de Gramont, nouveau dirigeant de l'organisation, reçoit carte blanche pour l'éliminer, menant à un duel final à Paris selon les règles traditionnelles de la Table.",
     "fichier_original": "John Wick 4 [VOSTFR] (2023).mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11726,7 +11726,7 @@ const MOVIES = [
     "resume": "Johnny, un trafiquant de données doté d'un implant cybernétique stockant des informations sensibles, devient une cible après le vol de données yakuza par son client. Il s'associe à Molly, une combattante augmentée, pour extraire le mot de passe caché dans sa tête, dans cette adaptation cyberpunk d'une nouvelle de William Gibson.",
     "fichier_original": "Johnny Mnemonic 1995.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11741,7 +11741,7 @@ const MOVIES = [
     "resume": "Zed, un Américain spécialiste des coffres-forts, se rend en France pour retrouver son ami Éric et rencontre Zoé, une prostituée parisienne. Éric lui propose de participer au braquage de la seule banque parisienne ouverte pendant la fête nationale, mais l'opération tourne au cauchemar et tout s'accélère vers la violence et le chaos.",
     "fichier_original": "Killing Zoe.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11756,7 +11756,7 @@ const MOVIES = [
     "resume": "Frank White, un baron de la drogue fraîchement sorti de prison, cherche à consolider son contrôle sur la pègre new-yorkaise en éliminant les organisations rivales colombiennes et chinoises. Lorsque des policiers corrompus tentent de l'assassiner, une escalade de violence s'ensuit jusqu'à un affrontement final dans le métro et à Times Square.",
     "fichier_original": "The King Of New York French.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11786,7 +11786,7 @@ const MOVIES = [
     "resume": "En 2035, un virus mortel a rendu la surface terrestre inhabitable, forçant l'humanité à vivre sous terre. Les scientifiques envoient James Cole, un prisonnier, dans le passé pour recueillir des informations sur l'origine du virus ; arrêté en 1990, il rencontre une psychiatre avant de découvrir que le vrai responsable de la catastrophe n'est pas celui qu'on soupçonnait.",
     "fichier_original": "L'Armée des 12 Singes.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11801,7 +11801,7 @@ const MOVIES = [
     "resume": "Cinq étudiants en médecine mènent des expériences secrètes pour explorer l'au-delà en provoquant des expériences de mort imminente. Chacun connaît des hallucinations liées à des personnes qu'il a lésées dans le passé, et doit affronter sa culpabilité et sa rédemption tandis que les visions surnaturelles s'intensifient.",
     "fichier_original": "L Experience Interdite.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11816,7 +11816,7 @@ const MOVIES = [
     "resume": "En 1988, deux policiers aux convictions opposées, l'un juif d'Algérie et l'autre musulman, sont contraints de collaborer à la brigade des stupéfiants pour démanteler un réseau de cocaïne se propageant dans les lycées parisiens. L'enquête révèle que derrière le trafic se cachent des islamistes radicalisés pilotés par un diplomate du Moyen-Orient.",
     "fichier_original": "L union sacree.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11832,7 +11832,7 @@ const MOVIES = [
     "resume": "Un homme naît avec l'apparence et les maux d'un vieillard mais rajeunit physiquement tout au long de sa vie. Il rencontre une jeune fille nommée Daisy et développe avec elle un lien profond qui traverse les décennies, leur relation étant confrontée au défi unique de leurs processus de vieillissement inversés, sur fond des grands événements historiques du XXe siècle.",
     "fichier_original": "L'étrange histoire de benjamin button cd1.avi, L'étrange histoire de benjamin button cd2.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11862,7 +11862,7 @@ const MOVIES = [
     "resume": "Le savant Krank, un génie génétique souffrant d'une tare l'empêchant de rêver, organise l'enlèvement d'enfants pour leur voler leurs rêves afin de rajeunir. Two personnages, One et Miette, s'allient pour sauver les enfants captifs et affronter le savant sur sa plate-forme isolée.",
     "fichier_original": "La cite des enfants perdus - 1995.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11876,7 +11876,7 @@ const MOVIES = [
     "resume": "Ferris Bueller, un adolescent charismatique mais cancre invétéré, décide de sécher l'école pour une journée d'aventure à Chicago. Il entraîne son meilleur ami et sa petite amie dans cette escapade remplie de péripéties, brisant régulièrement le quatrième mur pour expliquer ses pensées au spectateur.",
     "fichier_original": "La folle journee de Ferris Bueller 1986.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11890,7 +11890,7 @@ const MOVIES = [
     "resume": "Le film suit trois amis d'une cité de banlieue parisienne pendant une journée, au lendemain d'émeutes provoquées par la mise en coma d'un jeune habitant par la police. Vinz, Hubert et Saïd se retrouvent à la dérive entre leur quartier et Paris, tandis que Vinz porte un revolver volé à un policier et envisage de se venger, jusqu'à une confrontation finale tragique et ambiguë.",
     "fichier_original": "La Haine 1995.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11905,7 +11905,7 @@ const MOVIES = [
     "resume": "En 1935, dans le quartier des condamnés à mort du pénitencier de Cold Mountain, le gardien Paul Edgecomb rencontre John Coffey, un homme condamné pour meurtre doté d'un pouvoir de guérison miraculeux. Convaincu de l'innocence de John, Paul ne peut empêcher son exécution, découvrant néanmoins la vérité sur le véritable coupable.",
     "fichier_original": "La ligne verte.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11935,7 +11935,7 @@ const MOVIES = [
     "resume": "L'aventurière Lara Croft hérite d'une mystérieuse horloge de son père disparu, que recherche une organisation secrète, les Illuminati. Cette horloge est la clé pour récupérer les deux moitiés d'un artefact ancien capable de contrôler le temps et l'espace, que Lara doit détruire avant que les Illuminati n'exploitent son pouvoir.",
     "fichier_original": "Tomb Raider 1.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -11980,7 +11980,7 @@ const MOVIES = [
     "resume": "En 1959, Todd Anderson intègre la prestigieuse académie de Welton dans le Vermont, où il rencontre M. Keating, un professeur de littérature aux méthodes originales qui encourage ses élèves à profiter du jour présent. Inspirés, les étudiants ressuscitent le « Cercle des poètes disparus », avant de faire face aux conséquences tragiques de leur quête de liberté.",
     "fichier_original": "Le cercle des poetes disparus.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12026,7 +12026,7 @@ const MOVIES = [
     "resume": "Raymond Bettoun, chef d'un clan mafieux juif pied-noir du sud de la France, contrôle divers trafics. Son rival Pascal Villars, cherchant à le supplanter, fomente un conflit entre clans en orchestrant meurtres et trahisons ; Raymond se venge en le tuant le jour de Yom Kippour, avant d'être arrêté.",
     "fichier_original": "Le Grand Pardon.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12101,7 +12101,7 @@ const MOVIES = [
     "resume": "Le film suit Gabriel Lecouvreur, enquêteur impliqué dans une affaire de pillage de tombes et de meurtres dans la ville fictive d'Angernaud. L'intrigue sert de prétexte à une galerie de portraits caricaturaux d'habitants excentriques et marginaux, entre réalisme et poésie.",
     "fichier_original": "Le Poulpe.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12117,7 +12117,7 @@ const MOVIES = [
     "resume": "Deux prestidigitateurs britanniques de la fin du XIXe siècle s'engagent dans une rivalité dramatique après la mort accidentelle de l'épouse de l'un d'eux lors d'un tour de magie. Les deux magiciens se livrent une guerre impitoyable autour d'un tour appelé « l'homme transporté », impliquant même les recherches de Nikola Tesla.",
     "fichier_original": "The Prestige.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12131,7 +12131,7 @@ const MOVIES = [
     "resume": "Une stagiaire du FBI, Clarice Starling, sollicite l'aide d'un psychiatre cannibale emprisonné, le Dr Hannibal Lecter, pour capturer un tueur en série surnommé Buffalo Bill, qui s'attaque à de jeunes femmes. Grâce à des indices cryptiques et des échanges personnels, Lecter aide Starling à démasquer le meurtrier.",
     "fichier_original": "Le Silence des Agneaux 1991.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12146,7 +12146,7 @@ const MOVIES = [
     "resume": "Deux anges invisibles errent dans Berlin divisé, écoutant les pensées secrètes des habitants. L'un d'eux, Damiel, succombe au désir de devenir humain après avoir rencontré une trapéziste en détresse et renonce à son immortalité pour connaître l'amour et les sensations terrestres.",
     "fichier_original": "Les Ailes Du désir - Vostf - Win Wenders.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12176,7 +12176,7 @@ const MOVIES = [
     "resume": "Dans un futur lointain, Claude et son fils Piel fuient vers la planète Perdide mais Claude est mortellement blessé. Il contacte son ami Jaffar pour secourir Piel, qui entreprend un périlleux voyage rencontrant diverses créatures mystérieuses, jusqu'à la révélation d'un paradoxe temporel bouleversant.",
     "fichier_original": "Les Maitres du temps - 1982.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12190,7 +12190,7 @@ const MOVIES = [
     "resume": "En 1962 dans le Sud-Ouest français, quatre adolescents sont confrontés à des enjeux personnels et politiques majeurs : l'un découvre son homosexualité, une autre rejette la sexualité, un troisième affronte la mort de son frère à la guerre d'Algérie, tandis qu'un pied-noir révolté cristallise les tensions idéologiques du groupe.",
     "fichier_original": "Les Roseaux Sauvages.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12205,7 +12205,7 @@ const MOVIES = [
     "resume": "Fernand Naudin, ancien truand reconverti en province, se voit confier la garde des affaires criminelles d'un ami mourant à Paris. Il doit gérer un empire criminel tout en s'occupant de la fille du défunt, provoquant une impitoyable lutte de pouvoir avec les frères Volfoni, dans ce film culte aux dialogues truculents.",
     "fichier_original": "Les Tontons Flingueurs.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12220,7 +12220,7 @@ const MOVIES = [
     "resume": "Yuri Orlov, né en Ukraine soviétique et émigré aux États-Unis, devient trafiquant d'armes sans se préoccuper de l'idéologie de ses clients, menant une double vie entre ses activités illicites et sa famille. Poursuivi par un agent d'Interpol, il finit par réaliser qu'il servira de bouc émissaire après la mort tragique de son frère.",
     "fichier_original": "Lord of War.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12235,7 +12235,7 @@ const MOVIES = [
     "resume": "Un saxophoniste reçoit de mystérieuses cassettes vidéo montrant l'intérieur de sa maison, puis est arrêté pour le meurtre de sa femme. En prison, il se transforme mystérieusement en un jeune mécanicien vivant une vie complètement différente, qui s'entiche d'une femme fatale ressemblant à l'épouse assassinée, brouillant les frontières entre les deux réalités.",
     "fichier_original": "Lost Highway 1997 BRRip 720p x264 AAC - PRiSTiNE.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12251,7 +12251,7 @@ const MOVIES = [
     "resume": "Un tueur à gages solitaire vivant à New York accueille Mathilda, une jeune fille de douze ans dont la famille a été assassinée par des policiers corrompus. Il accepte de lui enseigner son métier afin qu'elle puisse venger son petit frère, développant avec elle une relation complexe et ambiguë mêlant mentorat et affection.",
     "fichier_original": "Leon.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12281,7 +12281,7 @@ const MOVIES = [
     "resume": "Ce second volet reprend en 1972 le retour de Jacques Mesrine en France, où il devient de plus en plus téméraire et médiatique, cultivant une image de gangster ennemi public numéro un, avant d'être fatalement pris en embuscade par la police en 1979.",
     "fichier_original": "Mesrine L'ennemi Public N°1.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12296,7 +12296,7 @@ const MOVIES = [
     "resume": "Ce premier volet biographique retrace le parcours du gangster français Jacques Mesrine, depuis son passage dans l'armée durant la guerre d'Algérie jusqu'à ses débuts criminels en France, au Canada et aux États-Unis, culminant avec son évasion spectaculaire d'une prison canadienne.",
     "fichier_original": "Mesrine L'Instinct.De Mort.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12311,7 +12311,7 @@ const MOVIES = [
     "resume": "Ce film énigmatique raconte l'histoire de Betty Elms, une aspirante actrice fraîchement arrivée à Los Angeles, qui se lie d'amitié avec une femme amnésique rescapée d'un accident. Le récit entrelace plusieurs intrigues apparemment sans lien avant de révéler progressivement ses véritables dimensions, entre rêve et réalité.",
     "fichier_original": "Mulholland Drive - David Lynch 2001.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12326,7 +12326,7 @@ const MOVIES = [
     "resume": "Une jeune femme rebelle et toxicomane, condamnée à perpétuité pour meurtre, est secrètement recrutée par les services secrets français. Elle suit une formation intensive pour devenir agent dormant, transformée en femme fatale sophistiquée, jusqu'à ce qu'une opération échoue et la force à disparaître.",
     "fichier_original": "Nikita - Anne Parillaud - Jean Reno - Tcheky Karyo.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12341,7 +12341,7 @@ const MOVIES = [
     "resume": "En 1993, durant la guerre de Bosnie, deux soldats ennemis — un Bosniaque et un Serbe — se retrouvent piégés dans un no man's land sous le feu des deux camps. Incapables de s'échapper, ils sollicitent l'aide des Casques Bleus français de la FORPRONU, tandis que cette situation locale devient un événement médiatique international.",
     "fichier_original": "No Man's Land - Fr.avi, No man's land - Danis Tanovic - 2001.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12371,7 +12371,7 @@ const MOVIES = [
     "resume": "Dans le Mississippi de 1937, trois détenus évadés partent à la recherche d'un trésor enfoui tout en étant poursuivis par un shérif implacable. Cette libre adaptation de l'Odyssée d'Homère transpose l'épopée classique dans le sud américain, le trio devenant par hasard un groupe musical à succès au cours de leur périple.",
     "fichier_original": "O'Brother (2000) (O Brother, Where Art Thou).mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12386,7 +12386,7 @@ const MOVIES = [
     "resume": "En Angleterre, dans un proche avenir, Alex DeLarge, un jeune délinquant passionné par Beethoven et l'ultraviolence, dirige une bande de voyous. Après avoir commis des crimes graves, il est emprisonné puis se soumet à un traitement psychologique controversé destiné à le réhabiliter, questionnant le libre arbitre et les dangers du totalitarisme.",
     "fichier_original": "Orange Mécanique.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12416,7 +12416,7 @@ const MOVIES = [
     "resume": "Un officier des forces spéciales américaines dirige une équipe d'élite en mission de sauvetage dans la jungle d'Amérique centrale. Le groupe découvre qu'il est pourchassé par une créature extraterrestre invisible dotée d'une technologie de camouflage, qui élimine les soldats un par un, forçant le héros à l'affronter seul.",
     "fichier_original": "Predator.1987.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12446,7 +12446,7 @@ const MOVIES = [
     "resume": "Le film transpose la tragédie de Shakespeare dans un quartier violent de Los Angeles, où les Capulet et les Montaigu sont deux gangs rivaux. Roméo et Juliette tombent passionnément amoureux malgré l'hostilité ancestrale entre leurs familles, menant à une série d'événements tragiques et à la mort des deux jeunes amoureux.",
     "fichier_original": "Romeo Juliette - HD.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12491,7 +12491,7 @@ const MOVIES = [
     "resume": "L'alpiniste autrichien Heinrich Harrer participe à une expédition sur le Nanga Parbat en 1939, mais se retrouve prisonnier des Britanniques durant la Seconde Guerre mondiale. Après son évasion, il gagne Lhassa au Tibet où il noue une amitié transformatrice avec le 14e dalaï-lama, alors enfant, avant que l'invasion chinoise de 1950 ne le force à quitter le pays.",
     "fichier_original": "7 Ans Au Tibet.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12521,7 +12521,7 @@ const MOVIES = [
     "resume": "Cette comédie criminelle suit deux intrigues croisées dans la pègre londonienne : un diamant volé qui passe entre les mains de divers criminels, et un promoteur de boxe empêtré avec un dangereux parrain après qu'un match truqué tourne mal.",
     "fichier_original": "Snatch.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12536,7 +12536,7 @@ const MOVIES = [
     "resume": "Trois scientifiques new-yorkais excentriques spécialisés en parapsychologie créent une entreprise privée pour capturer les fantômes qui envahissent la ville. Équipés de technologies futuristes, ils doivent affronter des manifestations paranormales de plus en plus puissantes, culminant avec l'apparition d'une entité sumérienne ancienne menaçant New York.",
     "fichier_original": "S.O.S.Fantomes.1984.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12551,7 +12551,7 @@ const MOVIES = [
     "resume": "À la fin de 1942, la 6e armée allemande avance en territoire soviétique avec Stalingrad pour objectif. Face à une résistance acharnée et à un hiver terrible, le film suit le lieutenant Hans von Witzland et ses hommes à travers les combats meurtriers, leur encerclement par les forces soviétiques et leurs tentatives de rébellion avant la mort inévitable.",
     "fichier_original": "Stalingrad 1.avi, Stalingrad 2.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12581,7 +12581,7 @@ const MOVIES = [
     "resume": "Deux clones humains vivent dans un complexe isolé et dystopique en croyant que le monde extérieur est contaminé. Lorsque l'un d'eux découvre que la « loterie » est en réalité une opération de prélèvement d'organes pour de riches donneurs, ils s'évadent pour exposer cette opération de clonage illégale.",
     "fichier_original": "The Island.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12611,7 +12611,7 @@ const MOVIES = [
     "resume": "Deux amies dont un simple week-end de détente se transforme en cavale, après qu'une tentative de viol interrompue par un meurtre les pousse à fuir vers le Mexique. Leur périple à travers le désert américain devient une quête d'émancipation personnelle qui culmine dans une fin tragique au bord du Grand Canyon.",
     "fichier_original": "Thelma et Louise.mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12626,7 +12626,7 @@ const MOVIES = [
     "resume": "Le lieutenant Pete « Maverick » Mitchell intègre l'école d'élite de pilotage de chasse de la marine américaine. Après la mort de son copilote lors d'un exercice tragique, Maverick traverse une crise personnelle avant de trouver la rédemption en participant à une mission de combat réelle où il fait preuve d'un nouveau sens de la confiance et du respect.",
     "fichier_original": "Top Gun.divx",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12641,7 +12641,7 @@ const MOVIES = [
     "resume": "Le roi Agamemnon de Mycènes cherche à conquérir la Grèce et profite de l'enlèvement d'Hélène par le prince Pâris de Troie pour lancer une offensive massive, recrutant le guerrier légendaire Achille. Le film suit la guerre de Troie jusqu'à la chute de la cité grâce à la ruse du cheval de bois.",
     "fichier_original": "Troie.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12656,7 +12656,7 @@ const MOVIES = [
     "resume": "Un jeune vendeur de bandes dessinées de Détroit rencontre une call-girl et l'épouse impulsivement. Après avoir accidentellement volé une valise de cocaïne appartenant à la mafia, le couple fuit à Los Angeles pour la revendre, menant à une confrontation violente et spectaculaire.",
     "fichier_original": "True Romance - HD.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12671,7 +12671,7 @@ const MOVIES = [
     "resume": "Le film suit Mickey et Mallory Knox, un jeune couple victimes de maltraitance familiale qui se lancent dans une virée sanglante à travers les États-Unis. Leur odyssée meurtrière attire l'attention des médias, qui les transforment en vedettes criminelles, soulevant des questions sur la responsabilité médiatique.",
     "fichier_original": "Tueurs ns (Natural Born Killers) .mp4",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12686,7 +12686,7 @@ const MOVIES = [
     "resume": "Un présentateur météo cynique se retrouve piégé dans une boucle temporelle le forçant à revivre indéfiniment le même jour. Après avoir d'abord exploité la situation à son avantage, il traverse plusieurs phases émotionnelles avant de comprendre que le véritable changement réside dans sa transformation personnelle et son amour sincère pour sa productrice.",
     "fichier_original": "Un.jour.sans.fin.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12701,7 +12701,7 @@ const MOVIES = [
     "resume": "Un jeune délinquant de 19 ans, condamné à six ans de prison, se retrouve confronté aux réalités brutales de la vie carcérale. Forcé de commettre un meurtre pour un clan mafieux corse, il devient indispensable à leur chef, tout en bâtissant en parallèle son propre réseau criminel jusqu'à devenir une figure dominante de l'établissement.",
     "fichier_original": "Un Prophete.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12716,7 +12716,7 @@ const MOVIES = [
     "resume": "À New York, un terroriste force le lieutenant John McClane, suspendu de ses fonctions, à participer à un périlleux jeu à travers la ville sous peine de voir d'autres bombes exploser. Accompagné d'un électricien rencontré à Harlem, McClane découvre que ce jeu cache un plan de vol d'or à la réserve fédérale, orchestré par le frère de son ancien ennemi Hans Gruber.",
     "fichier_original": "Une Journée en Enfer.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12730,7 +12730,7 @@ const MOVIES = [
     "resume": "Un agent fédéral interroge Verbal Kint, un petit escroc infirme et l'un des deux seuls survivants d'un massacre survenu sur un cargo. À travers des flashbacks, Kint raconte comment lui et quatre autres malfrats se sont retrouvés impliqués dans une affaire liée au légendaire criminel Keyser Söze, avant la révélation finale que tout n'était qu'une manipulation orchestrée par Kint lui-même.",
     "fichier_original": "The.Usual.Suspects.1995.avi, Usual Suspects.1995.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12745,7 +12745,7 @@ const MOVIES = [
     "resume": "Un anarchiste masqué menant une vendetta personnelle contre les tortionnaires d'un camp de concentration déclenche une révolution armée dans une Angleterre dystopique dirigée par un régime fasciste. Après avoir sauvé une jeune fille nommée Evey, il l'implique progressivement dans sa campagne pour ébranler les symboles du pouvoir et libérer le peuple.",
     "fichier_original": "V For Vendetta.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12774,7 +12774,7 @@ const MOVIES = [
     "resume": "Un délinquant simulant la folie se fait interner dans un hôpital psychiatrique pour échapper à la prison. Par sa personnalité forte, il s'oppose aux méthodes répressives de l'infirmière en chef et inspire les autres patients à se rebeller contre l'autoritarisme de l'établissement, avant de finir lobotomisé.",
     "fichier_original": "Vol au Dessus d'un Nid de Coucou - HD.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12789,7 +12789,7 @@ const MOVIES = [
     "resume": "À Derry, dans le Maine, sept adolescents marginalisés se regroupent au sein du « Club des Ratés » pour affronter une créature ancienne qui émerge des égouts tous les 27 ans pour se nourrir de leurs terreurs, incarnée par le clown maléfique Grippe-Sou.",
     "fichier_original": "Ca.2017.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12819,7 +12819,7 @@ const MOVIES = [
     "resume": "Ce film marque le redémarrage de la saga James Bond avec Daniel Craig dans le rôle de l'agent 007. Fraîchement promu, Bond poursuit le terroriste Le Chiffre jusqu'au Monténégro où se déroule une cruciale partie de poker, rencontrant Vesper Lynd, dont la trahison mène à un dénouement tragique à Venise.",
     "fichier_original": "Casino Royale.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12834,7 +12834,7 @@ const MOVIES = [
     "resume": "Un agent secret à la retraite est appelé à sortir de son isolement en Jamaïque pour une mission impliquant un dangereux criminel armé d'une arme biologique. Bond découvre qu'il a une fille avec son ancienne compagne Madeleine Swann, menant à un sacrifice final qui transforme le héros en homme vulnérable.",
     "fichier_original": "James Bond - No Time to Die.2021.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12849,7 +12849,7 @@ const MOVIES = [
     "resume": "Après avoir été présumé mort en Turquie, James Bond réapparaît pour enquêter sur des cyberattaques contre le MI6. Il découvre que le responsable est un ancien agent devenu terroriste nourrissant une vendetta personnelle contre M, et l'emmène à Skyfall, le manoir familial écossais, pour un affrontement final.",
     "fichier_original": "Skyfall.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12864,7 +12864,7 @@ const MOVIES = [
     "resume": "Indiana Jones se lance à la recherche du Saint Graal tandis que les nazis mènent leur propre quête. Confié le journal de son père disparu, il découvre des indices cruciaux dans les catacombes de Venise, puis libère son père retenu prisonnier avant de poursuivre ensemble leur quête jusqu'à un temple caché.",
     "fichier_original": "Indiana Jones 3 et la Derniere Croisade.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12894,7 +12894,7 @@ const MOVIES = [
     "resume": "En 1935 à Shanghai, Indiana Jones s'échappe d'un repaire de gangsters avant que son avion ne s'écrase en Inde, où il découvre un village victime d'enlèvements d'enfants perpétrés par une secte de prêtres maléfiques. Le groupe se lance dans une quête pour libérer les enfants et retrouver les pierres sacrées de Sankara.",
     "fichier_original": "Indiana Jones 2 et le temple maudit.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12909,7 +12909,7 @@ const MOVIES = [
     "resume": "En 1936, l'archéologue Indiana Jones est mandaté pour retrouver l'Arche d'alliance avant que les nazis ne s'en emparent. Après avoir découvert l'Arche dans le « Puits des âmes » avec l'aide de Marion Ravenwood, Jones doit affronter ses rivaux nazis pour la récupérer, jusqu'à son ouverture mystique fatale pour ses adversaires.",
     "fichier_original": "Indiana Jones 1 et les aventuriers de l'Arche Perdu.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -12939,7 +12939,7 @@ const MOVIES = [
     "resume": "Un commando de la CIA est envoyé à Prague pour appréhender un espion ennemi lors d'une réception à l'ambassade américaine, où celui-ci s'apprête à voler une disquette contenant la liste secrète des agents en Europe centrale. Mais l'équipe ignore que la CIA, soupçonnant une taupe parmi eux, a aussi dépêché une seconde équipe sur place. L'opération tourne au massacre et Ethan Hunt, seul survivant, devient le principal suspect.",
     "fichier_original": "Mission Impossible 1 (1996).mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img5.acsta.net/c_310_420/pictures/188/630/18863006_20130730124823207.jpg"
   },
   {
@@ -12954,7 +12954,7 @@ const MOVIES = [
     "resume": "Après un attentat au Kremlin, l'agence IMF est discréditée et le président lance le \"Protocole Fantôme\". Ethan Hunt, désormais dépourvu de tout soutien officiel, doit blanchir l'agence et empêcher de nouveaux attentats avec une équipe d'agents en fuite dont il ignore les véritables motivations.",
     "fichier_original": "Mission Impossible 4 Ghost Protocol (2011).mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img6.acsta.net/c_310_420/medias/nmedia/18/85/51/98/19843153.jpg"
   },
   {
@@ -12999,7 +12999,7 @@ const MOVIES = [
     "resume": "L'agent Ethan Hunt doit récupérer un virus génétiquement modifié appelé Chimera, volé par son ancien élève devenu ennemi, Sean Ambrose. Avec l'aide de Nyah Hall, l'ex-maîtresse d'Ambrose, Hunt doit infiltrer un laboratoire secret à Sydney pour récupérer l'antidote et déjouer les plans de son adversaire.",
     "fichier_original": "Mission Impossible 2 (2000).mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img5.acsta.net/c_310_420/medias/nmedia/18/70/64/92/19106209.jpg"
   },
   {
@@ -13056,7 +13056,7 @@ const MOVIES = [
     "resume": "Dans les quartiers populaires de Philadelphie, Rocky Balboa est un boxeur de seconde zone qui combat occasionnellement pour peu d'argent. Après l'abandon de son entraîneur Mickey, il se voit offrir une opportunité inattendue : affronter Apollo Creed, le champion du monde des poids lourds, pour le titre mondial.",
     "fichier_original": "Rocky I (1976) MULTi [1080p] BluRay x264-PopHD.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img4.acsta.net/c_310_420/pictures/21/11/16/15/01/4363069.jpg"
   },
   {
@@ -13084,7 +13084,7 @@ const MOVIES = [
     "resume": "Après avoir tenu tête au champion du monde Apollo Creed, Rocky Balboa devient une star. Cependant, blessé et souffrant de complications à la vision, il envisage d'abandonner la boxe. Malgré ses tentatives de reconstruction personnelle, il accepte une revanche face à Creed qui espère cette fois l'humilier clairement.",
     "fichier_original": "Rocky II (1979) MULTi [1080p] BluRay x264-PopHD.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img3.acsta.net/c_310_420/pictures/14/08/25/16/12/331381.jpg"
   },
   {
@@ -13098,7 +13098,7 @@ const MOVIES = [
     "resume": "Rocky Balboa, devenu champion du monde des poids lourds, connaît le succès et la célébrité. Son existence bascule lorsque le puissant Clubber Lang le met KO, révélant que \"l'étalon italien\" a perdu son avantage compétitif. Avec le soutien inattendu de son ancien rival Apollo Creed, Rocky entreprend de retrouver sa détermination avant d'affronter Lang dans un combat décisif.",
     "fichier_original": "Rocky III (1982) MULTi [1080p] BluRay x264-PopHD.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img6.acsta.net/c_310_420/medias/nmedia/18/36/23/17/19106061.jpg"
   },
   {
@@ -13112,7 +13112,7 @@ const MOVIES = [
     "resume": "Rocky Balboa, champion du monde de boxe poids lourd, affronte un nouvel adversaire redoutable : Ivan Drago, soutenu par l'Union soviétique. Dans ce combat intense, le boxeur défend non seulement son titre, mais aussi l'honneur de son pays face à ce challenger impressionnant.",
     "fichier_original": "Rocky IV (1985) MULTi [1080p] BluRay x264-PopHD.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img4.acsta.net/c_310_420/pictures/14/08/25/16/16/198079.jpg"
   },
   {
@@ -13126,7 +13126,7 @@ const MOVIES = [
     "resume": "Des problèmes physiques irréversibles forcent Rocky Balboa à abandonner sa carrière de boxeur. Appauvri, il devient entraîneur d'un jeune champion prometteur nommé Tommy Gunn. Mais Tommy succombe à la tentation financière et abandonne Rocky pour un coach plus riche.",
     "fichier_original": "Rocky V (1990) MULTi [1080p] BluRay x264-PopHD.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img4.acsta.net/c_310_420/pictures/14/08/25/16/19/557323.jpg"
   },
   {
@@ -13155,7 +13155,7 @@ const MOVIES = [
     "resume": "Une hôtesse de l'air arrondit ses fins de mois en convoyant de l'argent liquide pour un trafiquant d'armes. Arrêtée à l'aéroport par les autorités fédérales, elle accepte de collaborer pour l'appréhender, tout en mettant au point un plan ingénieux pour détourner 500 000 dollars d'un transfert prévu.",
     "fichier_original": "Jackie Brown (1997).avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img4.acsta.net/c_310_420/medias/04/05/00/040500_af.jpg"
   },
   {
@@ -13170,7 +13170,7 @@ const MOVIES = [
     "resume": "Le film suit l'odyssée sanglante et burlesque de petits malfrats dans la jungle de Hollywood à travers trois récits entrelacés. Ces histoires distinctes se croisent pour former un récit non-linéaire mettant en scène des personnages mémorables impliqués dans le crime organisé à Los Angeles.",
     "fichier_original": "Pulp Fiction.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img2.acsta.net/c_310_420/medias/nmedia/18/36/02/52/18846059.jpg"
   },
   {
@@ -13200,7 +13200,7 @@ const MOVIES = [
     "resume": "Six criminels planifient le cambriolage d'une bijouterie sous la direction de Joe Cabot et de son fils. L'opération tourne au bain de sang, forçant les malfrats à se réfugier dans un entrepôt sinistre où l'un d'eux soupçonne la présence d'une taupe parmi le groupe.",
     "fichier_original": "Reservoir Dogs - HD.avi",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": "https://fr.web.img4.acsta.net/c_310_420/medias/nmedia/18/35/49/60/18869530.jpg"
   },
   {
@@ -13215,7 +13215,7 @@ const MOVIES = [
     "resume": "Une organisation secrète appelée les Men in Black est chargée de réguler la présence des extraterrestres sur Terre. L'agent K recrute un jeune officier de police devenu l'agent J ; ensemble, ils affrontent une créature extraterrestre agressive qui cherche à s'emparer d'une galaxie protégée, cachée sous l'apparence d'un fermier humain.",
     "fichier_original": "Men in Black 1.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
@@ -13230,7 +13230,7 @@ const MOVIES = [
     "resume": "Après 15 ans d'activité, les agents J et K voient leur routine bouleversée quand Boris l'Animal s'échappe et remonte le temps pour éliminer K en 1969. Seul J se souvient de son partenaire disparu et voyage à son tour dans le passé pour le sauver et empêcher une invasion extraterrestre.",
     "fichier_original": "Men in black 3.mkv",
     "statut": "identifié",
-    "vu": false,
+    "vu": true,
     "affiche": null
   },
   {
